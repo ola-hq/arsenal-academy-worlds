@@ -1,0 +1,31 @@
+{
+  "status": "local browser and source checks passed; publication pending",
+  "authorization": "Jonathan direct go-live instruction in CURSOR1 01a234a7-1bec-7a43-afc6-759420add1fc, 2026-12-05; bounded single Academy writer assignment",
+  "baseline": "b70564e4635a82037048c99eac19fcf5c55d72da",
+  "asset_manifest": "assets/cursors/v10/manifest.json",
+  "routes": [
+    "index.html",
+    "legacy.html",
+    "classroom.html",
+    "classroom-stage.html",
+    "credits.html",
+    "docs/host-script.html"
+  ],
+  "implementation": "CSS-only media-gated native cursors, hotspot 3,3; no JavaScript or data changes",
+  "seeker": "Existing #knights native button only; keyboard Enter opened and close button dismissed the same school dialog",
+  "checks": [
+    "3 asset hashes match approved manifest, PNG dimensions all 36x40",
+    "Eight existing presenter/protocol tests pass",
+    "Local Chrome fine-pointer Explorer/Clickable/Seeker computed styles match native assets",
+    "Embedded Scouting body inherits correct trophy Explorer",
+    "Native input/textarea text, select default, disabled not-allowed, explicit draggable grab and resize ew-resize pass",
+    "All six Academy routes load approved Explorer cursor in local Chrome",
+    "Contenteditable cursor corrected and browser-verified as text",
+    "No captured console errors in focused local Chrome tab",
+    "Final native fixture: contenteditable text; actual input edit succeeded; audience film/player default"
+  ],
+  "limits": [
+    "CSS hover/fine-pointer gate inspected; no physical touch device test",
+    "Native OS cursor is not included in tab screenshot; computed CSS plus successful asset fetches establish assigned pointer artwork"
+  ]
+}

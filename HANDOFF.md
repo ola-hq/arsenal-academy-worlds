@@ -1,5 +1,14 @@
 # Arsenal Academy project handoff
 
+## Approved trophy cursor rollout — 5 December 2026
+
+New bounded CURSOR1 assignment under Jonathan’s direct current go-live instruction. The clean checkout matched remote main b70564e; no competing worktree or newer remote change was found. This is cursor-only work, separate from historical Academy redesigns.
+
+Six HTML routes load academy-cursor.css with a versioned key. The three approved v10 football assets are byte-matched to CURSOR1’s manifest, 36×40 with hotspot 3,3. Fine mouse pointers use still trophy Explorer and trophy-active Clickable; only the existing accessible #knights Easter egg uses key Seeker. Native fields, editable text, explicit grab/resize cursors, disabled controls and noninteractive audience cards retain their appropriate cursors. All rules are gated to hover/fine pointers. No cursor JS, tracking, sound, student data or lesson/presenter behavior changes.
+
+Focused Chrome checks covered the three cursor assignments, keyboard secret activation/dismissal, embedded Scouting, all six page styles and a temporary native-control fixture. Eight presenter/protocol tests pass. CSS pointer gate is inspected; no physical touch device test claimed. Screenshots omit the OS cursor; asset hash and computed cursor checks are the cursor evidence. See docs/evidence/trophy-cursor-20261205.json. Publication state follows PR/Pages records; do not infer it from local checks.
+
+
 ## Academy footer return route — 24 November 2026
 
 Added an OLA HQ button to the clubhouse and standalone journal footers, preserving Presenter Guide and source links. No lesson, presenter, roster, media or data behavior changes. Browser clicked the button through to the public OLA HQ homepage; footer screenshot is docs/screenshots/academy-return-local.jpg. Related OLA HQ patch repairs Deeper Waves card fit, moves its Arsenal Academy portal before Club DNA and adds La Ola FC Academy navigation. Publication state is recorded in PR/Pages history, not inferred from local QA.
