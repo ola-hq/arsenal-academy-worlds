@@ -1,0 +1,37 @@
+/* CURSOR1's approved football family: still Explorer, active Clickable.
+   Native CSS cursors only: no tracking, animation or added interaction. */
+@media (hover: hover) and (pointer: fine) {
+  html,
+  body {
+    cursor: url("assets/cursors/v10/trophy.png") 3 3, auto;
+  }
+
+  body :is(a[href], button:not(:disabled), summary, [role="button"]:not([aria-disabled="true"])) {
+    cursor: url("assets/cursors/v10/trophy-active.png") 3 3, pointer;
+  }
+
+  /* This is an existing, keyboard/touch accessible Easter-egg button.
+     Ordinary Newman navigation and championship stories stay Clickable. */
+  body #knights:not(:disabled) {
+    cursor: url("assets/cursors/v10/key.png") 3 3, pointer;
+  }
+
+  /* Keep native editing and explicitly noninteractive audience cards. */
+  body :is(input, textarea, select, option) {
+    cursor: revert;
+  }
+
+  body [contenteditable]:not([contenteditable="false"]),
+  body [contenteditable]:not([contenteditable="false"]) * {
+    cursor: text;
+  }
+
+  body :is(button:disabled, [aria-disabled="true"], [inert]) {
+    cursor: not-allowed;
+  }
+
+  body.audience-stage :is(.film, .player),
+  body .audience-stage :is(.film, .player) {
+    cursor: default;
+  }
+}
