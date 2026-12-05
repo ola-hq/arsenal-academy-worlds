@@ -1,0 +1,49 @@
+{
+  "source": "CURSOR1 sealed cursor-charms-20261205-v12",
+  "family": "football",
+  "date": "2026-12-05",
+  "selection": {
+    "turn": 12,
+    "size": 92,
+    "tipAngle": -137,
+    "tipLength": 6.6
+  },
+  "assets": {
+    "trophy.png": {
+      "size": [
+        39,
+        38
+      ],
+      "hotspot": [
+        6,
+        4
+      ],
+      "sha256": "3ad4b009b89651bc254722279f573e226de8512847d7d120554f20f4b83d536d",
+      "unchanged_from_v10": false
+    },
+    "trophy-active.png": {
+      "size": [
+        39,
+        38
+      ],
+      "hotspot": [
+        6,
+        4
+      ],
+      "sha256": "1be84e287040b887096d8a5a7217022066e0e3c8e2a427e51344e85056998195",
+      "unchanged_from_v10": false
+    },
+    "trophy-key.png": {
+      "size": [
+        39,
+        41
+      ],
+      "hotspot": [
+        6,
+        4
+      ],
+      "sha256": "6a52ce237bc917ede116046daa26dc3e62fc3ccd2aefb0aa5def3ee442b8f79c",
+      "unchanged_from_v10": false
+    }
+  }
+}
