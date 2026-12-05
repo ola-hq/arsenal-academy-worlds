@@ -1,0 +1,41 @@
+{
+  "status": "candidate browser checked; publication pending",
+  "baseline": "2d538bb45f042928310cada83c6d613c0a041212",
+  "authorization": "Jonathan renewed direct current go-live instruction in CURSOR1; bounded sole Academy writer",
+  "manifest": "assets/cursors/v12/manifest.json",
+  "routes": [
+    "index.html",
+    "legacy.html",
+    "classroom.html",
+    "classroom-stage.html",
+    "credits.html",
+    "docs/host-script.html"
+  ],
+  "hotspots": {
+    "explorer": [
+      6,
+      4
+    ],
+    "clickable": [
+      6,
+      4
+    ],
+    "seeker": [
+      6,
+      4
+    ]
+  },
+  "seeker": "existing #knights only",
+  "checks": [
+    "All three asset hashes/dimensions match sealed manifest",
+    "Chrome Explorer/Clickable/Seeker computed styles use v12 at6,4",
+    "Keyboard secret opened and dismissed",
+    "Native input edit succeeds; input/textarea/contenteditable text; select default; disabled not-allowed; explicit grab/ew-resize preserved; audience film/player default",
+    "Eight presenter/protocol tests pass",
+    "All six HTML files unchanged apart from stylesheet query key"
+  ],
+  "limits": [
+    "No physical touch test or forced-colors emulation; media gate inspected",
+    "Native OS pointer is omitted from tab screenshots"
+  ]
+}

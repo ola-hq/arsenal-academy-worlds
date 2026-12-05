@@ -1,5 +1,14 @@
 # Arsenal Academy project handoff
 
+## Selected v12 trophy refinement — 5 December 2026
+
+Continuation of the bounded single-writer CURSOR1 assignment under Jonathan’s renewed direct go-live instruction. Baseline remote main 2d538bb was clean; no newer changes or other worktrees were found. New sealed trophy normal/active assets are 39×38; aligned trophy-key is 39×41. All three use hotspot 6,4 and match the approved v12 hashes. Exact selection: turn12,size92,tipAngle−137,tipLength6.6.
+
+Existing CSS and six HTML stylesheet query keys now bind v12; only the existing #knights secret uses trophy-key. Added forced-colors:none to the existing hover/fine gate to preserve native high-contrast cues. Native editing, inputs, selects, explicit grab/resize, disabled and audience-card cursor behavior passed focused Chrome checks. Keyboard Enter opened the same existing Knights dialog; close dismissed it. All eight existing presenter/protocol tests pass. No JavaScript, lesson, media, data, route or secret changes. Six HTML files are exactly unchanged apart from the cursor CSS query key. Physical touch and forced-colors device modes were not emulated; source media gate checked.
+
+Candidate evidence: docs/evidence/trophy-cursor-v12-20261205.json. Final public acceptance is recorded in the release PR/Pages history; local checks alone are not deployment proof.
+
+
 ## Approved trophy cursor rollout — 5 December 2026
 
 New bounded CURSOR1 assignment under Jonathan’s direct current go-live instruction. The clean checkout matched remote main b70564e; no competing worktree or newer remote change was found. This is cursor-only work, separate from historical Academy redesigns.
