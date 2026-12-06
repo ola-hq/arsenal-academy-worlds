@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06",
+  "status": "candidate reviewed; final publication follows PR/Pages records",
+  "scope": "S6-authorized minor parent-HQ footer identity correction, two existing footers only",
+  "authorization": "Jonathan direct Dec6 request to remove Return and shrink official globe/OLA HQ parent identity across portals; scoped existing Academy owner handoff via S6",
+  "baseline_main": "743efdec86c610b4a195ce71f60f48b04e79bfcf",
+  "baseline_tree": "9f73af57a95b005740deac624c291aa3cf662899",
+  "globe": {
+    "path": "art/ola/ola-hq-globe.webp",
+    "existing_asset": true,
+    "sha256": "110b14d7a2f8dfaf16e7fd64028bbf03494a3e2a9b7e303bce45ac43c2d91f7f",
+    "official_source": "https://ola-hq.github.io/ola-hq/assets/entrances/ola-hq-globe-only-header-20261007.webp"
+  },
+  "checks": [
+    {
+      "focus": true,
+      "font": "Georgia, serif",
+      "fontSize": "15px",
+      "globe": {
+        "h": 24,
+        "natural": 160,
+        "w": 24
+      },
+      "h": 44,
+      "href": "https://ola-hq.github.io/ola-hq/",
+      "name": "OLA HQ",
+      "outline": "rgb(243, 216, 157) solid 3px",
+      "overflow": false,
+      "page": "/arsenal-academy-worlds/index.html",
+      "text": "OLA HQ",
+      "viewport": 1280,
+      "w": 121.7578125
+    },
+    {
+      "focus": true,
+      "font": "Georgia, serif",
+      "fontSize": "15px",
+      "globe": {
+        "h": 24,
+        "natural": 160,
+        "w": 24
+      },
+      "h": 44,
+      "href": "https://ola-hq.github.io/ola-hq/",
+      "name": "OLA HQ",
+      "outline": "rgb(243, 216, 157) solid 3px",
+      "overflow": false,
+      "page": "/arsenal-academy-worlds/legacy.html",
+      "text": "OLA HQ",
+      "viewport": 1280,
+      "w": 121.7578125
+    },
+    {
+      "focus": true,
+      "font": "Georgia, serif",
+      "fontSize": "15px",
+      "globe": {
+        "h": 24,
+        "natural": 160,
+        "w": 24
+      },
+      "h": 44,
+      "href": "https://ola-hq.github.io/ola-hq/",
+      "name": "OLA HQ",
+      "outline": "rgb(243, 216, 157) solid 3px",
+      "overflow": false,
+      "page": "/arsenal-academy-worlds/index.html",
+      "text": "OLA HQ",
+      "viewport": 390,
+      "w": 121.7578125
+    },
+    {
+      "focus": true,
+      "font": "Georgia, serif",
+      "fontSize": "15px",
+      "globe": {
+        "h": 24,
+        "natural": 160,
+        "w": 24
+      },
+      "h": 44,
+      "href": "https://ola-hq.github.io/ola-hq/",
+      "name": "OLA HQ",
+      "outline": "rgb(243, 216, 157) solid 3px",
+      "overflow": false,
+      "page": "/arsenal-academy-worlds/legacy.html",
+      "text": "OLA HQ",
+      "viewport": 390,
+      "w": 121.7578125
+    }
+  ],
+  "protected_scope": "No lesson, student data, JS, media, cursor, presenter, source-history or existing brand asset changes. HTML compare exact after restoring only footer anchor and CSS query. No new branding assets.",
+  "academy_wordmark": "No standalone approved Academy wordmark asset known; existing header is styled text, clubhouse title is baked into illustration. No extraction/generation.",
+  "limits": "Actual Chrome viewport overrides 1280x900 and390x844; no physical phone test",
+  "git_transport": "Terminal read-only Git fetch stalled; existing connected GitHub tools confirmed current branch/tree and provide same PR/Pages release path."
+}
